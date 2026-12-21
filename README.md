@@ -1,14 +1,15 @@
-Abdulrahman Ayad
-First-year Computer & AI Engineering student at the American University In Baghdad (AUIB). Focused on C, systems programming, and building toward applied machine learning and web development.
+# Abdulrahman Ayad
 
-What I'm Working With
-Languages: C, MATLAB, HTML/CSS (learning)
-Tools: Git, GitHub, VS Code
-Interests: Systems programming, AI/ML fundamentals, PC hardware
+First-year **Computer & AI Engineering** student at the American University of Iraq – Baghdad (AUIB). Focused on C, systems programming, and building toward applied machine learning and web development.
 
-Currently Building
-Organizing coursework and personal projects here
-Learning web design to put together a personal portfolio
+### What I'm Working With
+- **Languages:** C, MATLAB, HTML/CSS (learning)
+- **Tools:** Git, GitHub, VS Code
+- **Interests:** Systems programming, AI/ML fundamentals, PC hardware
 
-Contact
-Open to connecting on engineering, C, and AI projects.
+### Currently Building
+- Organizing coursework and personal projects here
+- Learning web design to put together a personal portfolio
+
+### Contact
+- Open to connecting on engineering, C, and AI projects.
