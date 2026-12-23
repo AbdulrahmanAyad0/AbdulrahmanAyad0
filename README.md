@@ -13,3 +13,5 @@ First-year **Computer & AI Engineering** student at the American University In B
 
 ### Contact
 - Open to connecting on engineering, C, and AI projects.
+
+- [C Programming Coursework](https://github.com/AbdulrahmanAyad0/C-Programming-Coursework) — CSC 140 programs and fundamentals from AUIB.
